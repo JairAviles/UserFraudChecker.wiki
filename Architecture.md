@@ -35,3 +35,30 @@ Detailed explanation:
 6. If user record is found, send it to the risk calculator
 7. Determine user risk based on user record data such as country, if email or phone are blocklisted
 8. API returns user record and user risk determined by the module 
+
+## User Fraud Check API
+
+A unique GET endpoint will be defined to check the user risk. Will accepts at least one of the following parameters
+
+1. Email
+1. Phone
+
+Request Sample:
+
+```js
+
+GET /api/users?email=firstName.lastName@example.com&phone=5555555555
+
+
+Sample 200 response:
+{
+
+}
+
+Sample 404 response:
+{
+ 
+}
+
+
+```
