@@ -47,17 +47,39 @@ Request Sample:
 
 ```js
 
-GET /api/users?email=firstName.lastName@example.com&phone=5555555555
+GET /api/users?email=john.doe@test.com&phone=5511223344
 
 
 Sample 200 response:
 {
+  "user": {
+    "id": "f5f0f4bd-fce2-44f8-bc57-219db97db0ca",
+    "firstName": "John",
+    "lastName": "Doe",
+    "phone": "5511223344",
+    "email": "john.doe@test.com",
+    "countryCode": "SB"
+  },
+  "riskLevel": "MID",
+  "riskFactors": [
+    "Email john.doe@test.com is blocklisted."
+  ]
+}
 
+Sample 400 response:
+{
+  "timestamp": "2024-02-05T21:51:17.557+00:00",
+  "status": 400,
+  "error": "Bad Request",
+  "path": "/api/users"
 }
 
 Sample 404 response:
 {
- 
+  "timestamp": "2024-02-05T21:46:58.543+00:00",
+  "status": 404,
+  "error": "Not Found",
+  "path": "/api/users"
 }
 
 
