@@ -22,4 +22,4 @@ This package contains the classes that serve the role of service containing the 
 
 This package contains utility classes, mostly static functions and enum used by the business logic layer.
 
-> > ![package_by_layer](https://github.com/JairAviles/UserFraudChecker/assets/178258/f91aa9d2-362f-48cb-bc8c-164caa306639)
+![package_by_layer](https://github.com/JairAviles/UserFraudChecker/assets/178258/f91aa9d2-362f-48cb-bc8c-164caa306639)
