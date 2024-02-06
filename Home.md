@@ -31,4 +31,5 @@ The user risk profile should include the risk factors associated with the assign
 ### Out of scope
 * Implementing authentication and authorization in the module checker
 * Processing multiple user record entries
+* CI/CD process
 * UX/UI design
