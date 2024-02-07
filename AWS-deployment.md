@@ -1,8 +1,8 @@
 ## Prerequisites
 
 1. Generate IAM user credentials from a user with proper permissions (e.g. AdministratorAccess) for programatic calls to your AWS account.
-1. Download, install and configure [AWS CLI v2.](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
-1. Download, install and configure [AWS SAM CLI.](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html)
+1. Download, install and configure [AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
+1. Download, install and configure [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html).
 
 ## Overview
 
