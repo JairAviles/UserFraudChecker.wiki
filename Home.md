@@ -4,7 +4,7 @@ These pages contain information about how this module works at a high level.
 
 To get started with it, go to the [README: Getting started section](https://github.com/JairAviles/UserFraudChecker?tab=readme-ov-file#getting-started).
 
-Go to the [Architecture](https://github.com/JairAviles/UserFraudChecker/wiki/Architecture), [Project Structure](https://github.com/JairAviles/UserFraudChecker/wiki/Project-Structure), AWS deployment, and [Appendices](https://github.com/JairAviles/UserFraudChecker/wiki/Appendices) pages for information about each topic.
+Go to the [Architecture](https://github.com/JairAviles/UserFraudChecker/wiki/Architecture), [Project Structure](https://github.com/JairAviles/UserFraudChecker/wiki/Project-Structure), [AWS deployment](https://github.com/JairAviles/UserFraudChecker/wiki/AWS-deployment), and [Appendices](https://github.com/JairAviles/UserFraudChecker/wiki/Appendices) pages for information about each topic.
 
 
 ## Background
